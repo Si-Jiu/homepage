@@ -181,6 +181,9 @@ export const ja: Translation = {
 	[Key.codeBlockCollapse]: "コードブロックを折りたたむ",
 	[Key.codeTreeExpand]: "コードツリーを拡大",
 	[Key.codeTreeCollapse]: "拡大表示を閉じる",
+	[Key.codeTreeFileNav]: "ファイルナビゲーション",
+	[Key.codeTreeContent]: "コード内容",
+	[Key.codeTreeDefaultTitle]: "プロジェクト",
 	[Key.announcement]: "お知らせ",
 	[Key.announcementClose]: "告知を閉じる",
 
@@ -222,6 +225,8 @@ export const ja: Translation = {
 	[Key.calendarPrevMonth]: "前の月",
 	[Key.calendarNextMonth]: "次の月",
 
+	[Key.markdownTableExpand]: "表を拡大",
+	[Key.markdownTablePreview]: "表のプレビュー",
 	[Key.mermaidControls]: "図のコントロール",
 	[Key.mermaidZoomIn]: "拡大",
 	[Key.mermaidZoomOut]: "縮小",

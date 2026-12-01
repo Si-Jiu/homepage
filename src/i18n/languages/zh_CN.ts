@@ -175,6 +175,9 @@ export const zh_CN: Translation = {
 	[Key.codeBlockCollapse]: "折叠代码块",
 	[Key.codeTreeExpand]: "放大代码树",
 	[Key.codeTreeCollapse]: "退出放大",
+	[Key.codeTreeFileNav]: "文件导航",
+	[Key.codeTreeContent]: "代码内容",
+	[Key.codeTreeDefaultTitle]: "项目",
 	[Key.announcement]: "公告",
 	[Key.announcementClose]: "关闭公告",
 
@@ -215,6 +218,8 @@ export const zh_CN: Translation = {
 	[Key.calendarPrevMonth]: "上一月",
 	[Key.calendarNextMonth]: "下一月",
 
+	[Key.markdownTableExpand]: "放大表格",
+	[Key.markdownTablePreview]: "表格预览",
 	[Key.mermaidControls]: "图表控件",
 	[Key.mermaidZoomIn]: "放大",
 	[Key.mermaidZoomOut]: "缩小",

@@ -184,6 +184,9 @@ export const es: Translation = {
 	[Key.codeBlockCollapse]: "Contraer bloque de código",
 	[Key.codeTreeExpand]: "Expandir árbol de código",
 	[Key.codeTreeCollapse]: "Cerrar vista ampliada",
+	[Key.codeTreeFileNav]: "Navegación de archivos",
+	[Key.codeTreeContent]: "Contenido del código",
+	[Key.codeTreeDefaultTitle]: "Proyecto",
 	[Key.announcement]: "Anuncio",
 	[Key.announcementClose]: "Cerrar anuncio",
 
@@ -225,6 +228,8 @@ export const es: Translation = {
 	[Key.calendarPrevMonth]: "Mes anterior",
 	[Key.calendarNextMonth]: "Mes siguiente",
 
+	[Key.markdownTableExpand]: "Ampliar tabla",
+	[Key.markdownTablePreview]: "Vista previa de la tabla",
 	[Key.mermaidControls]: "Controles del diagrama",
 	[Key.mermaidZoomIn]: "Acercar",
 	[Key.mermaidZoomOut]: "Alejar",

@@ -173,6 +173,9 @@ enum I18nKey {
 	codeBlockCollapse = "codeBlockCollapse",
 	codeTreeExpand = "codeTreeExpand",
 	codeTreeCollapse = "codeTreeCollapse",
+	codeTreeFileNav = "codeTreeFileNav",
+	codeTreeContent = "codeTreeContent",
+	codeTreeDefaultTitle = "codeTreeDefaultTitle",
 	announcement = "announcement",
 	announcementClose = "announcementClose",
 
@@ -213,6 +216,8 @@ enum I18nKey {
 	calendarPrevMonth = "calendarPrevMonth",
 	calendarNextMonth = "calendarNextMonth",
 
+	markdownTableExpand = "markdownTableExpand",
+	markdownTablePreview = "markdownTablePreview",
 	mermaidControls = "mermaidControls",
 	mermaidZoomIn = "mermaidZoomIn",
 	mermaidZoomOut = "mermaidZoomOut",

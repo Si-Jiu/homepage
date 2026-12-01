@@ -1,16 +1,19 @@
 ---
 import Pagination from "@components/molecules/Pagination.astro";
 import PostPage from "@components/organisms/PostPage.astro";
+import I18nKey from "@i18n/i18nKey";
+import { i18n } from "@i18n/translation";
+import MainGridLayout from "@layouts/MainGridLayout.astro";
+import { getListedPosts, getListedPostsList } from "@utils/content-utils";
+import { normalizePageSize } from "@utils/pagination";
 import type { GetStaticPaths } from "astro";
 import { postListConfig } from "@/config/postListConfig";
-import MainGridLayout from "@/layouts/MainGridLayout.astro";
-import { getSortedPosts, getSortedPostsList } from "@/utils/content-utils";
-import { i18n } from "@i18n/translation";
-import I18nKey from "@i18n/i18nKey";
 
 export const getStaticPaths = (async ({ paginate }) => {
-	const allBlogPosts = await getSortedPosts();
-	return paginate(allBlogPosts, { pageSize: postListConfig.pageSize });
+	const allBlogPosts = await getListedPosts();
+	return paginate(allBlogPosts, {
+		pageSize: normalizePageSize(postListConfig.pageSize),
+	});
 }) satisfies GetStaticPaths;
 // https://github.com/withastro/astro/issues/6507#issuecomment-1489916992
 
@@ -18,7 +21,7 @@ const { page } = Astro.props;
 
 const len = page.data.length;
 
-const sortedPostsList = await getSortedPostsList();
+const sortedPostsList = await getListedPostsList();
 const archiveSummary = `${sortedPostsList.length} ${i18n(I18nKey.postsCount)}`;
 ---
 

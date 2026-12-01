@@ -36,7 +36,8 @@ const postCategory = (currentPostCategory || "").trim();
 // - 文章页 → 所属分类弱高亮（soft）；
 // - 其它（关于等）→ 无高亮。
 // query 分类（?category=）在静态站点构建期不可知，由客户端校正。
-const softCategory = !isHome && !isPosts && !isArchive && postCategory ? postCategory : "";
+const softCategory =
+	!isHome && !isPosts && !isArchive && postCategory ? postCategory : "";
 ---
 
 <!-- nav landmark：分类栏静态渲染在 Swup 容器外，需要独立 landmark 才能通过
@@ -183,6 +184,6 @@ const softCategory = !isHome && !isPosts && !isArchive && postCategory ? postCat
 	} else {
 		document.addEventListener("swup:enable", () => {
 			window.swup?.hooks.on("content:replace", syncCategoryBar);
-		});
+		}, { once: true });
 	}
 </script>
